@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "fivegems",
+  "version": "${version}",
+  "name": "Five Gems Mod",
+  "description": "Four elemental gems granting effects and visual/name tint while held.",
+  "authors": [
+    "Custom Mod"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.fivegems.FiveGemsMod"
+    ],
+    "client": [
+      "com.example.fivegems.FiveGemsClient"
+    ]
+  },
+  "mixins": [
+    "fivegems.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
